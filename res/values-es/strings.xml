@@ -33,7 +33,7 @@
     <string name="setting_about">Acerca de %1$s</string>
     <string name="application_version">Versión %1$s</string>
     <string name="setting_clear_cache">Limpiar caché</string>
-    <string name="setting_clear_cache_subtitle">Eliminar contenido de la caché incuído imágenes descargadas de la web</string>
+    <string name="setting_clear_cache_subtitle">Eliminar contenido de la caché incluido imágenes descargadas de la web</string>
     <string name="confirm_clear_cached_content">¿Limpiar contenido de la caché?</string>
     <string name="article_collection_nothing_found">Sin resultados</string>
     <string name="article_collection_selected_not_available">El artículo seleccionado no está disponible</string>
@@ -88,7 +88,7 @@
     <string name="setting_auto_paste">Pegar automáticamente desde el portapapeles</string>
     <string name="shortcut_lookup_short_label">Búsqueda</string>
     <string name="shortcut_lookup_long_label">Buscar una palabra</string>
-    <string name="formats_supported_header">Formatos compatibles: .slob, .mdx, .zip (Stardict, GoldenDict), .dsl, .dsl.gz, dsl.dz (Lingvo DSL)</string>
+    <string name="formats_supported_header">Formatos compatibles: .slob, .mdx, .zip (Stardict, GoldenDict), .dsl, .dsl.gz, .dsl.dz (Lingvo DSL)</string>
     <string name="main_empty_dictionaries_details"><![CDATA[
         <b>Ningún diccionario esta abierto</b><br/><br/>
         <small>
