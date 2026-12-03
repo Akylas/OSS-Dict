@@ -1,3 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle_lookup">Serĉo</string>
+    <string name="subtitle_bookmark">Legosignoj</string>
+    <string name="subtitle_history">Historio</string>
+    <string name="subtitle_dictionaries">Vortaroj</string>
+    <string name="action_find_dictionaries">Trovi vortarojn</string>
+    <string name="action_find_in_page">Trovi en paĝo</string>
+    <string name="action_bookmark_article">Aldoni legosignon</string>
+    <string name="action_filter">Filtri</string>
+    <string name="action_ascending">Ascendanta</string>
+    <string name="action_descending">Descendanta</string>
+    <string name="action_sort_by_title">Per titolo</string>
+    <string name="action_sort_by_time">Per tempo</string>
+    <string name="action_lookup">Serĉi</string>
+    <string name="shortcut_lookup_short_label">Serĉi</string>
+    <string name="shortcut_lookup_long_label">Serĉi vorton</string>
+    <plurals name="dict_item_count">
+        <item quantity="zero">%,d items</item>
+        <item quantity="one">%,d listero</item>
+        <item quantity="two">%,d items</item>
+        <item quantity="few">%,d items</item>
+        <item quantity="many">%,d items</item>
+        <item quantity="other">%,d listeroj</item>
+    </plurals>
+    <string name="action_zoom_out">Malzomi</string>
+    <string name="action_zoom_in">Zomi</string>
+    <string name="action_zoom_reset">Reagordi zomon</string>
+    <string name="action_select_style">Stilo…</string>
+    <string name="select_style">Elekti stilon</string>
+    <string name="default_style_title">Defaŭlto</string>
+    <string name="subtitle_settings">Agordoj</string>
+    <string name="setting_remote_content_always">Ĉiam</string>
+    <string name="setting_remote_content_wifi">Kiam en vifio</string>
+    <string name="setting_remote_content_never">Neniam</string>
+    <string name="setting_remote_content">Ŝargi foran enhavon</string>
+    <string name="setting_about">Pri %1$s</string>
+    <string name="formats_supported_header">Kongruaj formatoj: .slob, .mdx, .zip (Stardict, GoldenDict), .dsl, .dsl.gz, .dsl.dz (Lingvo DSL)</string>
+    <string name="main_empty_dictionaries_details"><![CDATA[
+        <b>Neniuj vortaroj estas malfermitaj</b><br/><br/>
+        <small>
+        OSS-Dict kongruas kun formatoj: <b>.slob</b> (Aard/slob), <b>.mdx</b> (MDict), <b>StarDict</b> kiel <b>.zip</b> arkivoj enhavantaj .ifo/.dict/.idx, <b>.dsl</b>/<b>.dsl.gz</b>/<b>.dsl.dz</b> (Lingvo DSL).<br/><br/>
+        Vi povas elŝuti vortarojn el projekta vikio: <a href="https://github.com/itkach/slob/wiki/Dictionaries">Vortaroj (slob repo)</a> aŭ el la OSS‑Dict eldonoj kaj komunumaj deponejoj.
+        </small>
+        ]]></string>
+    <string name="main_empty_dictionaries_title">Neniuj vortaroj estas malfermitaj</string>
+    <string name="main_empty_dictionaries_subtitle">OSS-Dict kongruas la sekvaj formatoj</string>
+    <string name="main_empty_dictionaries_download_text" tools:ignore="UnusedResources">Vi povas trovi ligilojn por vortaroj</string>
+    <string name="here" tools:ignore="UnusedResources">ĉi tie</string>
+    <string name="action_get_dictionaries">Akiri vortarojn</string>
+    <string name="action_open_in_browser">Malfermi en retumilon</string>
+    <string name="action_reload">Reŝarĝi</string>
+    <string name="action_download_and_add">Elŝutu kaj aldonu</string>
+    <string name="dictionary_download_title">Aldoni vortaron?</string>
+    <string name="dictionary_download_message_folder">%1$s estos elŝuti en via vortaran dosierujon kaj aldonis al la aplikaĵo.</string>
+    <string name="dictionary_download_message_app_storage">%1$s estos elŝuti en aplikaĵa memoro kaj aldonis al la aplikaĵo. Ĝi estas forprena kiam vi forprenas la vortaro.</string>
+    <string name="dictionary_download_size">Grando: %1$s</string>
+    <string name="dictionary_download_unsupported_title">Dosiero malkongrua</string>
+    <string name="dictionary_download_unsupported_message">%1$s ne estas vortaran formaton, ke OSS-Dict povas aldoni senpere. Vi povas elŝuti ĝin kun via retumilo anstataŭe.</string>
+    <string name="msg_dictionary_download_started">Elŝutas %1$s…</string>
+    <string name="msg_dictionary_download_failed">Malsukcesis elŝuti %1$s</string>
+    <string name="msg_dictionary_extract_failed">Malsukcesis eltiri %1$s</string>
+    <string name="msg_dictionary_archive_empty">Neniuj vortaroj trovis en %1$s</string>
+    <string name="application_version">Versiono %1$s</string>
+    <string name="setting_clear_cache">Foriĝi bufron</string>
+    <string name="setting_clear_cache_subtitle">Forigi bufran enhavon, inkluzivas bildoj elŝutis de interreto</string>
 </resources>
