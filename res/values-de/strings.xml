@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">OSS Dict</string>
     <string name="subtitle_lookup">Finden</string>
     <string name="subtitle_bookmark">Lesezeichen</string>
@@ -102,4 +102,31 @@
     <string name="setting_disable_random_lookup">Zufällige Suche deaktivieren</string>
     <string name="setting_remote_content_cache_first">Remote Content nur laden wenn er nicht bereits gecached ist</string>
     <string name="setting_disable_javascript_subtitle">Das Deaktivieren von JavaScript hat ungewollte Nebenwirkungen wie das Anwenden von benutzerdefinierten Styles und dem Laden von fremden Inhalten.</string>
+    <string name="shortcut_lookup_short_label">Nachschlagen</string>
+    <string name="shortcut_lookup_long_label">Schlage ein Wort nach</string>
+    <string name="formats_supported_header">Unterstützte Formate: .slob, .mdx, .zip (Stardict, GoldenDict), .dsl, .dsl.gz, .dsl.dz (Lingvo DSL)</string>
+    <string name="main_empty_dictionaries_details"><![CDATA[
+        <b>Es sind keine Wörterbücher geöffnet</b><br/><br/>
+        <small>
+        OSS-Dict unterstützt die folgenden Format: <b>.slob</b> (Aard/slob), <b>.mdx</b> (MDict), <b>StarDict</b> als .ifo/.dict/.idx beinhaltende <b>.zip</b>-Archive, <b>.dsl</b>/<b>.dsl.gz</b>/<b>.dsl.dz</b> (Lingvo DSL).<br/><br/>
+        Sie können vorgefertigte Wörterbücher aus dem Projektwiki herunterladen: <a href="https://github.com/itkach/slob/wiki/Dictionaries">Wörterbücher (slob repo)</a> oder aus den OSS‑Dict-Releases und Community-Repositories.
+        </small>
+        ]]></string>
+    <string name="main_empty_dictionaries_title">Es sind keine Wörterbücher geöffnet</string>
+    <string name="main_empty_dictionaries_subtitle">OSS-Dict unterstützt folgende Datenformate</string>
+    <string name="here" tools:ignore="UnusedResources">hier</string>
+    <string name="action_open_in_browser">Im Browser laden</string>
+    <string name="action_reload">Neu laden</string>
+    <string name="action_download_and_add">Herunterladen und hinzufügen</string>
+    <string name="dictionary_download_title">Wörterbuch hinzufügen?</string>
+    <string name="dictionary_download_message_folder">%1$s wird in Ihren Wörterbuchordner heruntergeladen und zur App hinzugefügt werden.</string>
+    <string name="dictionary_download_message_app_storage">%1$s wird in den Appspeicher heruntergeladen und zur App hinzugefügt werden. Es wird sobald Sie das Wörterbuch entfernen gelöscht werden.</string>
+    <string name="dictionary_download_size">Größe: %1$s</string>
+    <string name="dictionary_download_unsupported_title">Nicht unterstützte Datei</string>
+    <string name="dictionary_download_unsupported_message">%1$s hat ein Wörterbuchformat, das OSS-Dict nicht direkt hinzufügen kann. Sie können es stattdessen mit Ihrem Browser herunterladen.</string>
+    <string name="msg_dictionary_download_started">Lade %1$s herunter…</string>
+    <string name="msg_dictionary_download_failed">Herunterladen von %1$s fehlgeschlagen</string>
+    <string name="msg_dictionary_extract_failed">Extrahieren von %1$s fehlgeschlagen</string>
+    <string name="msg_dictionary_archive_empty">Kein Wörterbuch in %1$s gefunden</string>
+    <string name="dictionaries_rename_title">Wörterbuch umbenennen</string>
 </resources>
