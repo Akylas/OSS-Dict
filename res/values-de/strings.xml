@@ -129,4 +129,20 @@
     <string name="msg_dictionary_extract_failed">Extrahieren von %1$s fehlgeschlagen</string>
     <string name="msg_dictionary_archive_empty">Kein Wörterbuch in %1$s gefunden</string>
     <string name="dictionaries_rename_title">Wörterbuch umbenennen</string>
+    <string name="dictionaries_rename_hint">Anzeigename</string>
+    <string name="dictionaries_original_label">Original: %1$s</string>
+    <string name="action_rename">Umbenennen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_reset">Zurücksetzen</string>
+    <string name="action_select_dictionary_folder">Wörterbuchordner auswählen</string>
+    <string name="msg_no_activity_to_select_folder">Keine App verfügbar, um Ordner auszuwählen</string>
+    <string name="setting_auto_load_folder">Bibliotheksordner</string>
+    <string name="setting_auto_load_folder_subtitle">Wörterbücher automatisch aus einem ausgewählten Ordner laden</string>
+    <string name="setting_auto_move_to_folder">Automatisch in Ordner verschieben</string>
+    <string name="setting_auto_move_to_folder_subtitle_disabled">Setze zuerst einen Bibliotheksordner</string>
+    <string name="msg_folder_selected">Ordner erfolgreich ausgewählt</string>
+    <string name="msg_failed_to_select_folder">Ordnerauswählen fehlgeschlagen</string>
+    <string name="msg_move_to_auto_load_folder_hint">Hinweis: Bewegen Sie Wörterbuchdateien zur automatischen Verwaltung in Ihren Bibliotheksordner</string>
+    <string name="dialog_clear_auto_load_folder_message">Alle aus diesem Ordner geladenen Wörterbücher werden aus der App entfernt. Dies kann nicht rückgängig gemacht werden.</string>
 </resources>
